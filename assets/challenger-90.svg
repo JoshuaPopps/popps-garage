@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1280" viewBox="0 0 1920 1280" role="img" aria-label="Silver 2018 Dodge Challenger in profile with BADNEW5 plate, chrome on gloss black">
+<defs>
+<linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="28%" stop-color="#dcdce3"/><stop offset="48%" stop-color="#9d9da7"/><stop offset="62%" stop-color="#f2f2f6"/><stop offset="82%" stop-color="#bdbdc7"/><stop offset="100%" stop-color="#83838e"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f4f4f8"/><stop offset="35%" stop-color="#c9c9d2"/><stop offset="60%" stop-color="#8f8f9b"/><stop offset="100%" stop-color="#5c5c66"/></linearGradient>
+<linearGradient id="silverbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e8e8ee"/><stop offset="45%" stop-color="#b9b9c2"/><stop offset="75%" stop-color="#7d7d88"/><stop offset="100%" stop-color="#55555f"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#9d6bff" stop-opacity=".30"/><stop offset="100%" stop-color="#9d6bff" stop-opacity="0"/></radialGradient>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="soft2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="1920" height="1280" fill="#070709"/>
+<line x1="0" y1="0" x2="0" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="96" y1="0" x2="96" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="192" y1="0" x2="192" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="288" y1="0" x2="288" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="384" y1="0" x2="384" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="480" y1="0" x2="480" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="576" y1="0" x2="576" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="672" y1="0" x2="672" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="768" y1="0" x2="768" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="864" y1="0" x2="864" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="960" y1="0" x2="960" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1056" y1="0" x2="1056" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1152" y1="0" x2="1152" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1248" y1="0" x2="1248" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1344" y1="0" x2="1344" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1440" y1="0" x2="1440" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1536" y1="0" x2="1536" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1632" y1="0" x2="1632" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1728" y1="0" x2="1728" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1824" y1="0" x2="1824" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="1920" y1="0" x2="1920" y2="1280" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="0" x2="1920" y2="0" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="96" x2="1920" y2="96" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="192" x2="1920" y2="192" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="288" x2="1920" y2="288" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="384" x2="1920" y2="384" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="480" x2="1920" y2="480" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="576" x2="1920" y2="576" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="672" x2="1920" y2="672" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="768" x2="1920" y2="768" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="864" x2="1920" y2="864" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="960" x2="1920" y2="960" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="1056" x2="1920" y2="1056" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="1152" x2="1920" y2="1152" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<line x1="0" y1="1248" x2="1920" y2="1248" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+<ellipse cx="960" cy="640" rx="780" ry="420" fill="url(#glow)" filter="url(#soft)"/>
+<ellipse cx="960" cy="1068" rx="760" ry="26" fill="#000000" opacity=".55" filter="url(#soft2)"/>
+<!-- Challenger side profile, nose left -->
+<path d="M 212 948 L 206 884 Q 210 832 262 816 L 420 790 L 758 746 Q 798 740 828 716 L 958 612 Q 978 596 1020 592 L 1258 590 Q 1328 592 1380 630 L 1558 758 Q 1600 774 1650 780 L 1698 800 Q 1730 830 1724 880 L 1714 948 L 1600 958 L 1530 958 L 700 958 L 640 958 L 330 958 Z" fill="url(#silverbody)" stroke="url(#chrome)" stroke-width="7" stroke-linejoin="round"/>
+<!-- glasshouse -->
+<path d="M 852 722 L 972 616 Q 988 602 1012 600 L 1250 598 Q 1288 600 1310 624 L 1396 700 Q 1408 714 1392 720 L 872 722 Z" fill="#0a0a0c" stroke="url(#chrome)" stroke-width="4" stroke-linejoin="round"/>
+<line x1="1120" y1="606" x2="1108" y2="720" stroke="url(#chrome)" stroke-width="4"/>
+<!-- character line -->
+<path d="M 300 852 Q 800 812 1660 828" fill="none" stroke="#f2f2f6" stroke-width="5" opacity=".55"/>
+<!-- door cut -->
+<path d="M 1080 736 Q 1072 840 1084 952" fill="none" stroke="#55555f" stroke-width="4"/>
+<!-- hood scoop hint -->
+<path d="M 520 782 L 660 768" stroke="#5c5c66" stroke-width="6" stroke-linecap="round"/>
+<path d="M 520 800 L 660 786" stroke="#5c5c66" stroke-width="6" stroke-linecap="round"/>
+<!-- front round headlights -->
+<circle cx="262" cy="858" r="30" fill="#101014" stroke="url(#chrome)" stroke-width="6"/>
+<circle cx="262" cy="858" r="12" fill="#9d6bff" filter="url(#soft2)"/>
+<circle cx="330" cy="852" r="24" fill="#101014" stroke="url(#chrome)" stroke-width="5"/>
+<circle cx="330" cy="852" r="9" fill="#c4a6ff" filter="url(#soft2)"/>
+<!-- split grille bar -->
+<line x1="212" y1="836" x2="380" y2="824" stroke="url(#chrome)" stroke-width="7" stroke-linecap="round"/>
+<!-- full-width rear LED bar -->
+<line x1="1642" y1="816" x2="1718" y2="824" stroke="#9d6bff" stroke-width="10" stroke-linecap="round" filter="url(#soft2)"/>
+<line x1="1642" y1="816" x2="1718" y2="824" stroke="#c4a6ff" stroke-width="4" stroke-linecap="round"/>
+<!-- wheels: gloss-black Blacktop rims, chrome lip -->
+<g>
+<circle cx="560" cy="920" r="150" fill="#0d0d10" stroke="#2b2b33" stroke-width="4"/>
+<circle cx="560" cy="920" r="88" fill="#101014" stroke="url(#chrome)" stroke-width="7"/>
+<line x1="560" y1="920" x2="560" y2="842" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<line x1="560" y1="920" x2="628" y2="884" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<line x1="560" y1="920" x2="628" y2="956" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<line x1="560" y1="920" x2="492" y2="956" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<line x1="560" y1="920" x2="492" y2="884" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<circle cx="560" cy="920" r="22" fill="url(#chrome)"/>
+<circle cx="560" cy="920" r="22" fill="none" stroke="#55555f" stroke-width="2"/>
+</g>
+<g>
+<circle cx="1380" cy="920" r="150" fill="#0d0d10" stroke="#2b2b33" stroke-width="4"/>
+<circle cx="1380" cy="920" r="88" fill="#101014" stroke="url(#chrome)" stroke-width="7"/>
+<line x1="1380" y1="920" x2="1380" y2="842" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<line x1="1380" y1="920" x2="1448" y2="884" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<line x1="1380" y1="920" x2="1448" y2="956" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<line x1="1380" y1="920" x2="1312" y2="956" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<line x1="1380" y1="920" x2="1312" y2="884" stroke="#c6c6cf" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1380" cy="920" r="22" fill="url(#chrome)"/>
+<circle cx="1380" cy="920" r="22" fill="none" stroke="#55555f" stroke-width="2"/>
+</g>
+<!-- nameplate -->
+<text x="960" y="1112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="14" fill="#9d9da7">2018 CHALLENGER SXT</text>
+<rect x="700" y="1136" width="520" height="104" rx="14" fill="#0a0a0c" stroke="url(#chrome)" stroke-width="6"/>
+<text x="960" y="1208" text-anchor="middle" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="8" fill="#ededf2">BADNEW5</text>
+<circle cx="728" cy="1188" r="7" fill="url(#chrome)"/>
+<circle cx="1192" cy="1188" r="7" fill="url(#chrome)"/>
+<circle cx="200" cy="160" r="16" fill="#17171d" stroke="url(#chrome)" stroke-width="4"/>
+<line x1="192.5" y1="157.3" x2="207.5" y2="162.7" stroke="#c6c6cf" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1720" cy="160" r="16" fill="#17171d" stroke="url(#chrome)" stroke-width="4"/>
+<line x1="1713.4" y1="164.6" x2="1726.6" y2="155.4" stroke="#c6c6cf" stroke-width="4" stroke-linecap="round"/>
+<circle cx="200" cy="1120" r="16" fill="#17171d" stroke="url(#chrome)" stroke-width="4"/>
+<line x1="196.6" y1="1112.7" x2="203.4" y2="1127.3" stroke="#c6c6cf" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1720" cy="1120" r="16" fill="#17171d" stroke="url(#chrome)" stroke-width="4"/>
+<line x1="1712.1" y1="1121.4" x2="1727.9" y2="1118.6" stroke="#c6c6cf" stroke-width="4" stroke-linecap="round"/>
+</svg>
