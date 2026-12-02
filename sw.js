@@ -1,6 +1,6 @@
 /* Pocket Garage service worker — caches the landing page shell so the
    garage works offline and can be added to the home screen. */
-var CACHE = 'pocket-garage-v31';
+var CACHE = 'pocket-garage-v32';
 var ASSETS = [
   './',
   'index.html',
@@ -19,7 +19,7 @@ var ASSETS = [
   'assets/fuel-log-90.jpg',
   'assets/parts-stash-90.jpg',
   'assets/documents-renewals-90.jpg',
-  'assets/library-reader-90.jpg'
+  'assets/chopper-daddy-90.png'
 ];
 
 self.addEventListener('install', function (event) {
