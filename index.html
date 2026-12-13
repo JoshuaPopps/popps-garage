@@ -146,12 +146,12 @@
       </span>
     </a>
 
-    <a class="card" href="http://192.168.1.66:8887/">
+    <a class="card" href="#" id="manualCard">
       <span class="card-img"><img src="assets/chopper-daddy-90.png" alt="Crying baby with a lollipop, traditional tattoo style, on gloss black" loading="lazy"></span>
       <span class="card-body">
         <span class="kicker">Manuals &middot; Shop sheet N&ordm; 12</span>
         <span class="card-title chrome-text">Chopper Daddy&rsquo;s Shop Manual</span>
-        <span class="card-desc">All eight Harley shop manuals plus tips and magazine search &mdash; on the home network, so it opens on home WiFi. Install it from there to use it offline.</span>
+        <span class="card-desc">All eight Harley shop manuals plus tips and magazine search &mdash; on the home network, so it opens on home WiFi. Tap once to set your home server address (kept in this browser only), then install it from there to use it offline.</span>
         <span class="card-cta">Open the manual &rarr;</span>
       </span>
     </a>
@@ -167,7 +167,13 @@
 
     <div class="changelog-list" id="changelog-list" hidden>
     <article class="log-app">
-      <h3><span class="chrome-text">Pocket Garage</span> <span class="log-live">v32 live</span></h3>
+      <h3><span class="chrome-text">Pocket Garage</span> <span class="log-live">v33 live</span></h3>
+      <div class="log-ver">
+        <h4>v33 &mdash; Dec 13, 2026</h4>
+        <ul>
+          <li>Privacy scrub: the home-network manual card no longer carries a baked-in home address &mdash; tap it once to set your server address, kept in this browser only.</li>
+        </ul>
+      </div>
       <div class="log-ver">
         <h4>v32 &mdash; Dec 1, 2026</h4>
         <ul>
@@ -410,7 +416,7 @@
       <div class="log-ver">
         <h4>v17 &mdash; Nov 25, 2026</h4>
         <ul>
-          <li>Knucklehead VIN decode in the VIN tab (1940&ndash;47 serial system &mdash; 47FL6216 = 1947 FL, 74ci OHV, 7.0:1) plus the Knucklehead tire-pressure table (4.00&times;18 / 5.00&times;16).</li>
+          <li>Knucklehead VIN decode in the VIN tab (1940&ndash;47 serial system &mdash; 46EL2222 = 1946 EL, 61ci OHV, 7.0:1) plus the Knucklehead tire-pressure table (4.00&times;18 / 5.00&times;16).</li>
         </ul>
       </div>
       <div class="log-ver">
@@ -1292,6 +1298,25 @@
   }).catch(function () {
     clearTimeout(buildTimeout);
     finishBuild(null);
+  });
+})();
+</script>
+<script>
+/* Home-network manual card: address is set once by the owner and kept in
+   this browser only — never baked into the published page. */
+(function(){
+  var card=document.getElementById('manualCard'); if(!card) return;
+  function saved(){ try{return localStorage.getItem('pg-manual-url')||'';}catch(e){return '';} }
+  card.addEventListener('click',function(e){
+    e.preventDefault();
+    var url=saved();
+    if(!url){
+      url=window.prompt('Home server address for the shop manual app (kept in this browser only):','');
+      if(!url) return;
+      url=url.trim(); if(!/^https?:\/\//i.test(url)) url='http://'+url;
+      try{localStorage.setItem('pg-manual-url',url);}catch(err){}
+    }
+    window.open(url,'_blank','noopener');
   });
 })();
 </script>
