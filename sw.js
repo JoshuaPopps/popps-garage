@@ -1,8 +1,12 @@
 /* Pocket Garage service worker — caches the landing page shell so the
    garage works offline and can be added to the home screen. */
-var CACHE = 'pocket-garage-v37';
+var CACHE = 'pocket-garage-v39';
 var CACHE_PREFIX = 'pocket-garage-';
 var ASSETS = [
+  './bike-profile.js',
+  './bike-families.js',
+  './bike-art.js',
+  './bike-picker.js',
   './polish.css', './polish.js', './bike-hero.js',
   './',
   'index.html',
