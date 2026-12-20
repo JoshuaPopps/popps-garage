@@ -27,3 +27,7 @@ Plain HTML/CSS, no backend. Same 1990 Treatment visual system as the apps
 Card pictures live under `assets/` as self-contained SVG files — each one
 carries its ink-on-graph-paper drawing embedded, so the page has no
 external image dependencies.
+
+## Disclaimer
+
+Independent project. Not affiliated with or endorsed by Harley-Davidson, S&S Cycle, Keihin, or Clymer. All trademarks belong to their owners.

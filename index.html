@@ -8,104 +8,60 @@
 <meta name="theme-color" content="#070709">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=Pirata+One&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 </head>
 <body>
 <main class="wrap">
 
   <header class="masthead">
-    <p class="eyebrow">shop notes &mdash; one garage, twelve tools</p>
+    <p class="eyebrow">Pocket Garage &mdash; start with your bike</p>
     <h1 class="chrome-text">Pocket Garage</h1>
-    <p class="lede">Everything built in the garage, in one place. Pick a tool and get to work &mdash; no accounts, no ads, nothing to install unless you want it on your home screen.</p>
-    <p class="freeline">Free. No account. Works offline in the garage.</p>
+    <p class="lede">Free tools for your bike. No account, no ads, works offline in the garage.</p>
   </header>
 
+
+  <section class="start-here" aria-label="Start here">
+    <h2 class="chrome-text">Start here: your bike</h2>
+    <p class="start-sub">Pick your bike, then pick the job. That&rsquo;s it &mdash; every tool is under one of four jobs.</p>
+    <div class="bike-picker" id="bike-picker"></div>
+    <p class="bike-status" id="bike-status">No bike picked yet &mdash; add yours, try the demo, or just browse the jobs below.</p>
+    <div class="job-grid">
+      <button class="job-btn" type="button" data-group="group-fix">Fix it<small>Something&rsquo;s wrong</small></button>
+      <button class="job-btn" type="button" data-group="group-tune">Tune it<small>Carb, timing, power</small></button>
+      <button class="job-btn" type="button" data-group="group-track">Track it<small>Service, fuel, papers</small></button>
+      <button class="job-btn" type="button" data-group="group-ride">Ride &amp; look it up<small>Speedo and manuals</small></button>
+    </div>
+    <details class="add-bike" id="add-bike">
+      <summary>Add your bike</summary>
+      <form id="add-bike-form">
+        <label>Year<input id="add-year" inputmode="numeric" placeholder="1995" autocomplete="off"></label>
+        <label>Model<input id="add-model" placeholder="Fat Boy" autocomplete="off"></label>
+        <button class="add-btn" type="submit">Save my bike</button>
+      </form>
+      <p class="bike-status">Saved on this phone, in this browser only. Each tool still keeps its own book for now &mdash; adding your bike here doesn&rsquo;t fill the tools in yet.</p>
+      <button class="remove-demo" id="remove-demo" type="button" hidden>Remove the demo bike</button>
+    </details>
+  </section>
+
+  <details class="dash-fold">
+    <summary>Your bike at a glance &mdash; what&rsquo;s due, what&rsquo;s open, last jobs</summary>
   <section class="dash" id="bike-dash" aria-label="Your bikes">
     <div class="dash-head">
-      <h2 class="chrome-text">Your Bikes</h2>
-      <p class="dash-sub">One tap shows where each bike stands across the garage &mdash; what&rsquo;s due, what&rsquo;s open, the last carb change, the last timing job, the last run. Read straight from the apps on this phone; nothing leaves it, and nothing here writes back to them.</p>
+      <h2 class="chrome-text">Your Bike</h2>
+      <p class="dash-sub">Where the demo Fat Boy stands across the tools on this phone &mdash; what&rsquo;s due, what&rsquo;s open, the last carb change, the last timing job, the last run. Read from the tools on this phone; nothing leaves it.</p>
     </div>
     <p class="dash-wide" id="dash-wide">Checking the garage&hellip;</p>
     <div class="dash-grid" id="dash-grid"></div>
     <p class="dash-note" id="dash-note"></p>
   </section>
+  </details>
 
-  <section class="grid" aria-label="Garage apps">
+  <section aria-label="Garage tools by job">
 
-    <a class="card" href="https://joshuapopps.github.io/gps-speedometer/">
-      <span class="card-img"><img src="assets/speedometer-90.svg" alt="GPS speedometer dial, chrome on gloss black" loading="lazy"></span>
-      <span class="card-body">
-        <span class="kicker">Speedo &middot; Shop sheet N&ordm; 1</span>
-        <span class="card-title chrome-text">GPS Speedometer</span>
-        <span class="card-desc">Your phone is the speedo &mdash; big GPS speed, trip stats, and a speed-only Simple view.</span>
-        <span class="card-cta">Open the speedo &rarr;</span>
-      </span>
-    </a>
-
-    <a class="card" href="https://joshuapopps.github.io/evo-wiring-planner/">
-      <span class="card-img"><img src="assets/evo-wiring-90b.svg" alt="Dynatek 2000i ignition module and dual-fire coil, chrome on gloss black" loading="lazy"></span>
-      <span class="card-body">
-        <span class="kicker">Wiring &middot; Shop sheet N&ordm; 2</span>
-        <span class="card-title chrome-text">Evo Wiring Planner</span>
-        <span class="card-desc">Build a harness you can trace at midnight.</span>
-        <span class="card-cta">Open the planner &rarr;</span>
-      </span>
-    </a>
-
-    <a class="card" href="https://joshuapopps.github.io/carb-tune-journal-pwa/">
-      <span class="card-img"><img src="assets/carb-tune-90.svg" alt="Motorcycle carburetor with jets and screwdriver, chrome on gloss black" loading="lazy"></span>
-      <span class="card-body">
-        <span class="kicker">Carbs &middot; Shop sheet N&ordm; 3</span>
-        <span class="card-title chrome-text">Carb Tune Journal</span>
-        <span class="card-desc">The jetting notebook &mdash; every pilot, main and needle change, written down.</span>
-        <span class="card-cta">Open the journal &rarr;</span>
-      </span>
-    </a>
-
-    <a class="card" href="https://joshuapopps.github.io/bike-maintenance-log-pwa/">
-      <span class="card-img"><img src="assets/bike-log-90.svg" alt="Chopper on a shop lift with tools, chrome on gloss black" loading="lazy"></span>
-      <span class="card-body">
-        <span class="kicker">Service &middot; Shop sheet N&ordm; 4</span>
-        <span class="card-title chrome-text">Bike Maintenance Log</span>
-        <span class="card-desc">The service tracker &mdash; oil, brakes, tires, and what&rsquo;s due next.</span>
-        <span class="card-cta">Open the log &rarr;</span>
-      </span>
-    </a>
-
-    <a class="card" href="https://joshuapopps.github.io/popps-garage-dyno/">
-      <span class="card-img"><img src="assets/dyno-90.svg" alt="Motorcycle on a dynamometer with power curve and gauge, chrome on gloss black" loading="lazy"></span>
-      <span class="card-body">
-        <span class="kicker">Dyno &middot; Shop sheet N&ordm; 5</span>
-        <span class="card-title chrome-text">Pocket Garage Dyno</span>
-        <span class="card-desc">The dyno app &mdash; runs, curves, and what the motor actually made.</span>
-        <span class="card-cta">Open the dyno &rarr;</span>
-      </span>
-    </a>
-
-
-    <a class="card" href="https://joshuapopps.github.io/ignition-timing-helper/">
-      <span class="card-img"><img src="assets/timing-90.svg" alt="Flywheel with TDC and 20 degree timing marks and a timing light, chrome on gloss black" loading="lazy"></span>
-      <span class="card-body">
-        <span class="kicker">Timing &middot; Shop sheet N&ordm; 6</span>
-        <span class="card-title chrome-text">Ignition Timing Helper</span>
-        <span class="card-desc">Time the spark &mdash; Dyna 2000i setup, flywheel mark math, and the bench tests.</span>
-        <span class="card-cta">Open the helper &rarr;</span>
-      </span>
-    </a>
-
-    <a class="card" href="https://joshuapopps.github.io/garage-build-sheets/">
-      <span class="card-img"><img src="assets/build-sheets-90.svg" alt="Garage build sheet with tagged photo, spec list, progress ring and QR code, chrome on gloss black" loading="lazy"></span>
-      <span class="card-body">
-        <span class="kicker">Builds &middot; Shop sheet N&ordm; 7</span>
-        <span class="card-title chrome-text">Garage Build Sheets</span>
-        <span class="card-desc">The living build sheet &mdash; your bikes, your mods, your photos and notes, in six magazine styles.</span>
-        <span class="card-cta">Open the sheets &rarr;</span>
-      </span>
-    </a>
-
+    <details class="tool-group" id="group-fix">
+      <summary><span class="g-title chrome-text">Fix it</span><span class="g-sub">Something&rsquo;s wrong</span><span class="g-count">1 tool</span></summary>
+      <div class="grid">
     <a class="card" href="https://joshuapopps.github.io/evo-diagnostic/">
       <span class="card-img"><img src="assets/evo-diagnostic-90.svg" alt="Stethoscope wrapped around a chrome V-twin engine, purple and chrome on gloss black" loading="lazy"></span>
       <span class="card-body">
@@ -115,9 +71,56 @@
         <span class="card-cta">Open the diagnostic &rarr;</span>
       </span>
     </a>
+      </div>
+    </details>
 
+    <details class="tool-group" id="group-tune">
+      <summary><span class="g-title chrome-text">Tune it</span><span class="g-sub">Carb, timing, power</span><span class="g-count">3 tools</span></summary>
+      <div class="grid">
+    <a class="card" href="https://joshuapopps.github.io/carb-tune-journal-pwa/">
+      <span class="card-img"><img src="assets/carb-tune-90.svg" alt="Motorcycle carburetor with jets and screwdriver, chrome on gloss black" loading="lazy"></span>
+      <span class="card-body">
+        <span class="kicker">Carbs &middot; Shop sheet N&ordm; 3</span>
+        <span class="card-title chrome-text">Carb Tune Journal</span>
+        <span class="card-desc">The jetting notebook &mdash; every pilot, main and needle change, written down.</span>
+        <span class="card-cta">Open the journal &rarr;</span>
+      </span>
+    </a>
+    <a class="card" href="https://joshuapopps.github.io/ignition-timing-helper/">
+      <span class="card-img"><img src="assets/timing-90.svg" alt="Flywheel with TDC and 20 degree timing marks and a timing light, chrome on gloss black" loading="lazy"></span>
+      <span class="card-body">
+        <span class="kicker">Timing &middot; Shop sheet N&ordm; 6</span>
+        <span class="card-title chrome-text">Ignition Timing Helper</span>
+        <span class="card-desc">Time the spark &mdash; Dyna 2000i setup, flywheel mark math, and the bench tests.</span>
+        <span class="card-cta">Open the helper &rarr;</span>
+      </span>
+    </a>
+    <a class="card" href="https://joshuapopps.github.io/popps-garage-dyno/">
+      <span class="card-img"><img src="assets/dyno-90.svg" alt="Motorcycle on a dynamometer with power curve and gauge, chrome on gloss black" loading="lazy"></span>
+      <span class="card-body">
+        <span class="kicker">Dyno &middot; Shop sheet N&ordm; 5</span>
+        <span class="card-title chrome-text">Pocket Garage Dyno</span>
+        <span class="card-desc">The dyno app &mdash; runs, curves, and what the motor actually made.</span>
+        <span class="card-cta">Open the dyno &rarr;</span>
+      </span>
+    </a>
+      </div>
+    </details>
+
+    <details class="tool-group" id="group-track">
+      <summary><span class="g-title chrome-text">Track it</span><span class="g-sub">Service, fuel, papers, parts</span><span class="g-count">5 tools</span></summary>
+      <div class="grid">
+    <a class="card" href="https://joshuapopps.github.io/bike-maintenance-log-pwa/">
+      <span class="card-img"><img src="assets/bike-log-90.svg" alt="Chopper on a shop lift with tools, chrome on gloss black" loading="lazy"></span>
+      <span class="card-body">
+        <span class="kicker">Service &middot; Shop sheet N&ordm; 4</span>
+        <span class="card-title chrome-text">Bike Maintenance Log</span>
+        <span class="card-desc">The service tracker &mdash; oil, brakes, tires, and what&rsquo;s due next.</span>
+        <span class="card-cta">Open the log &rarr;</span>
+      </span>
+    </a>
     <a class="card" href="https://joshuapopps.github.io/fuel-log-pwa/">
-      <span class="card-img"><img src="assets/fuel-log-90.jpg" alt="Chrome fuel gauge dial with needle, purple backlight on black" loading="lazy"></span>
+      <span class="card-img"><img src="assets/fuel-log-90.png" alt="Chrome fuel gauge dial with needle, purple backlight on black" loading="lazy"></span>
       <span class="card-body">
         <span class="kicker">Fuel &middot; Shop sheet N&ordm; 9</span>
         <span class="card-title chrome-text">Fuel Log</span>
@@ -125,9 +128,17 @@
         <span class="card-cta">Open the log &rarr;</span>
       </span>
     </a>
-
+    <a class="card" href="https://joshuapopps.github.io/garage-build-sheets/">
+      <span class="card-img"><img src="assets/build-sheets-90.svg" alt="Garage build sheet with tagged photo, spec list, progress ring and QR code, chrome on gloss black" loading="lazy"></span>
+      <span class="card-body">
+        <span class="kicker">Builds &middot; Shop sheet N&ordm; 7</span>
+        <span class="card-title chrome-text">Garage Build Sheets</span>
+        <span class="card-desc">The living build sheet &mdash; your bikes, your mods, your photos and notes, in six magazine styles.</span>
+        <span class="card-cta">Open the sheets &rarr;</span>
+      </span>
+    </a>
     <a class="card" href="https://joshuapopps.github.io/parts-stash-pwa/">
-      <span class="card-img"><img src="assets/parts-stash-90.jpg" alt="Open parts bin spilling chrome bolts, washers, and a sprocket across a bench" loading="lazy"></span>
+      <span class="card-img"><img src="assets/parts-stash-90.png" alt="Open parts bin spilling chrome bolts, washers, and a sprocket across a bench" loading="lazy"></span>
       <span class="card-body">
         <span class="kicker">Parts &middot; Shop sheet N&ordm; 10</span>
         <span class="card-title chrome-text">Parts Stash</span>
@@ -135,9 +146,8 @@
         <span class="card-cta">Open the stash &rarr;</span>
       </span>
     </a>
-
     <a class="card" href="https://joshuapopps.github.io/documents-renewals-pwa/">
-      <span class="card-img"><img src="assets/documents-renewals-90.jpg" alt="Stack of papers, a blank license plate, and a pen on a workbench under a purple lamp" loading="lazy"></span>
+      <span class="card-img"><img src="assets/documents-renewals-90.png" alt="Stack of papers, a blank license plate, and a pen on a workbench under a purple lamp" loading="lazy"></span>
       <span class="card-body">
         <span class="kicker">Papers &middot; Shop sheet N&ordm; 11</span>
         <span class="card-title chrome-text">Documents &amp; Renewals</span>
@@ -145,7 +155,30 @@
         <span class="card-cta">Open the papers &rarr;</span>
       </span>
     </a>
+      </div>
+    </details>
 
+    <details class="tool-group" id="group-ride">
+      <summary><span class="g-title chrome-text">Ride &amp; look it up</span><span class="g-sub">Speedo and manuals</span><span class="g-count">3 tools</span></summary>
+      <div class="grid">
+    <a class="card" href="https://joshuapopps.github.io/gps-speedometer/">
+      <span class="card-img"><img src="assets/speedometer-90.svg" alt="GPS speedometer dial, chrome on gloss black" loading="lazy"></span>
+      <span class="card-body">
+        <span class="kicker">Speedo &middot; Shop sheet N&ordm; 1</span>
+        <span class="card-title chrome-text">GPS Speedometer</span>
+        <span class="card-desc">Your phone is the speedo &mdash; big GPS speed, trip stats, and a speed-only Simple view.</span>
+        <span class="card-cta">Open the speedo &rarr;</span>
+      </span>
+    </a>
+    <a class="card" href="https://joshuapopps.github.io/library-reader-pwa/">
+      <span class="card-img"><img src="assets/library-reader-90.png" alt="Shop manuals on a bench, chrome on gloss black" loading="lazy"></span>
+      <span class="card-body">
+        <span class="kicker">Manuals &middot; Library</span>
+        <span class="card-title chrome-text">Library Reader</span>
+        <span class="card-desc">The shop manuals and magazines, searchable from your phone.</span>
+        <span class="card-cta">Open the library &rarr;</span>
+      </span>
+    </a>
     <a class="card" href="#" id="manualCard">
       <span class="card-img"><img src="assets/chopper-daddy-90.png" alt="Crying baby with a lollipop, traditional tattoo style, on gloss black" loading="lazy"></span>
       <span class="card-body">
@@ -155,6 +188,8 @@
         <span class="card-cta">Open the manual &rarr;</span>
       </span>
     </a>
+      </div>
+    </details>
 
   </section>
 
@@ -556,8 +591,8 @@
  *   { sessions: [{ when, bike, tree, answers, ranked }],
  *     baselines: { <roster id>: { rpm, sd, when } },
  *     bike, bikes: [user-added { id, name, base, carb, timing }] }.
- *   The roster itself lives in its data.js: b1 1995 Fat Boy Bobber,
- *   b2 1990 Softail, b3 1947 Knucklehead — same three ids below.
+ *   Dec 20, 2026: this board's roster is the single demo Fat Boy
+ *   (b1) only — see ROSTER below.
  * - Carb Tune Journal: localStorage "carb-tune-journal-v1"
  *   { bikes: { <id>: { id, name, year, make, model, odometer, notes } },
  *     carbs: { <id>: { id, bike_id, model, nickname, status,
@@ -580,11 +615,8 @@
  *       combo: { baseline, displacement_ci, compression, carb, cam,
  *                exhaust, heads, air, fuel, rev_limit },
  *       peak_hp, peak_hp_rpm, peak_tq, peak_tq_rpm, tempF, altFt } ].
- *   NO bike field. Baselines map to bikes only by engine family:
- *   "knuckle-74" is the 1947 Knucklehead (unique); "evo-1340" is the
- *   Evolution 1340 shared by BOTH the 1995 Fat Boy and the 1990
- *   Softail — a run on it is shown on both cards, flagged SHARED,
- *   never silently pinned to one bike.
+ *   NO bike field. The demo Fat Boy claims only the "evo-1340"
+ *   baseline family.
  * - GPS Speedometer: localStorage "gpsSpeedo.rides.v1"
  *   [ { id, start, end, durationMs, distanceM, maxMs, gainM,
  *       points, imported } ] plus "gpsSpeedo.current.v1" for a ride
@@ -593,10 +625,8 @@
  * - Ignition Timing Helper: localStorage
  *   "ignition-timing-helper-log-v1"
  *   { version: 1, entries: [{ date, bike, ignition, method, curve,
- *     result, notes }] }. Bike is FREE TEXT (datalist suggestions
- *   "1995 Fat Boy", "1990 Softail", "1947 Knucklehead") — matched by
- *   exact normalized name against the aliases below. Build Sheets'
- *   roster key for timing IS the name, same rule.
+ *     result, notes }] }. Bike is FREE TEXT — matched by exact
+ *   normalized name against the aliases below.
  * - Garage Build Sheets: IndexedDB "garage-build-sheets" v1,
  *   object stores "kv" + "photos"; kv key "store" holds
  *   { version, bikes: [{ id, name, base, year, make, model,
@@ -630,25 +660,18 @@
 (function () {
   'use strict';
 
+  /* Dec 20, 2026: one demo profile only — a generic 1995 Fat Boy.
+   * The old three-bike roster (the owner's own bikes) is wiped from
+   * the public page; stored app data on the phone is untouched, and
+   * this board simply no longer shows those bikes until the dash
+   * reads the shared bike profile (Phase 2, unverified). */
   var ROSTER = [
-    { id: 'b1', name: '1995 Fat Boy Bobber',
+    { id: 'b1', name: '1995 Harley-Davidson Fat Boy (demo)',
       base: '1995 Harley-Davidson Fat Boy FLSTF',
-      aliases: ['1995 fat boy bobber', '1995 fat boy'],
+      aliases: ['1995 harley-davidson fat boy (demo)', '1995 fat boy', '1995 fat boy bobber'],
       carbKey: 'b1',
-      timingNames: ['1995 fat boy bobber', '1995 fat boy'],
-      dynoBaselines: ['evo-1340'], dynoShared: true },
-    { id: 'b2', name: '1990 Softail',
-      base: '1990 Harley-Davidson Heritage Softail Classic FLSTC',
-      aliases: ['1990 softail'],
-      carbKey: 'b2',
-      timingNames: ['1990 softail'],
-      dynoBaselines: ['evo-1340'], dynoShared: true },
-    { id: 'b3', name: '1947 Knucklehead',
-      base: '1947 Harley-Davidson FL',
-      aliases: ['1947 knucklehead'],
-      carbKey: 'b3',
-      timingNames: ['1947 knucklehead'],
-      dynoBaselines: ['knuckle-74'], dynoShared: false }
+      timingNames: ['1995 harley-davidson fat boy (demo)', '1995 fat boy', '1995 fat boy bobber'],
+      dynoBaselines: ['evo-1340'], dynoShared: false }
   ];
 
   var APP_URLS = {
@@ -1320,5 +1343,116 @@
   });
 })();
 </script>
+
+<script>
+/* Start here: bike first. Reads/writes the shared bike profile keys
+ * (pocket-garage-bikes / -next, same pattern as bike-profile.js) on
+ * this origin only. Standalone: it does NOT claim the tools pick the
+ * bike up — cross-app sharing is Phase 2 and unverified on phones. */
+(function () {
+  'use strict';
+  var KEY = 'pocket-garage-bikes', NEXT = 'pocket-garage-bikes-next',
+      SEL = 'pocket-garage-selected-bike';
+  var DEMO = { key: 'b1', name: '1995 Harley-Davidson Fat Boy (demo)', year: 1995,
+    model: 'Fat Boy', carb: 'Keihin CV40',
+    carbFacts: { mainJet: '170', pilotJet: '42', floatHeight: '0.413-0.453 in' },
+    notes: 'Demo bike \u2014 delete it and add your own.', demo: true };
+  var picker = document.getElementById('bike-picker');
+  var status = document.getElementById('bike-status');
+  var removeBtn = document.getElementById('remove-demo');
+  if (!picker) return;
+  function read() {
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (!raw) return null;
+      var v = JSON.parse(raw);
+      return Array.isArray(v) ? v : null;
+    } catch (e) { return null; }
+  }
+  function write(bikes) {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(bikes));
+      var max = 3;
+      bikes.forEach(function (b) {
+        var m = /^b(\d+)$/.exec(b && b.key || '');
+        if (m) max = Math.max(max, +m[1]);
+      });
+      var cur = parseInt(localStorage.getItem(NEXT) || '0', 10);
+      localStorage.setItem(NEXT, String(Math.max(cur || 0, max + 1, 4)));
+    } catch (e) { /* storage unavailable: picker still works this visit */ }
+  }
+  function selected() {
+    try { return localStorage.getItem(SEL) || ''; } catch (e) { return ''; }
+  }
+  function select(key) {
+    try { localStorage.setItem(SEL, key); } catch (e) {}
+    render();
+  }
+  function render() {
+    var bikes = read();
+    var list = (bikes && bikes.length) ? bikes : [DEMO];
+    var sel = selected();
+    picker.innerHTML = '';
+    list.forEach(function (b) {
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'bike-chip';
+      btn.setAttribute('aria-pressed', b.key === sel ? 'true' : 'false');
+      btn.textContent = b.name || ((b.year || '') + ' ' + (b.model || 'Bike'));
+      btn.addEventListener('click', function () {
+        if (!bikes || !bikes.length) write([DEMO]);
+        select(b.key);
+      });
+      picker.appendChild(btn);
+    });
+    var current = null;
+    list.forEach(function (b) { if (b.key === sel) current = b; });
+    status.textContent = current
+      ? 'Working on: ' + current.name + ' \u2014 now pick the job.'
+      : 'No bike picked yet \u2014 add yours, try the demo, or just browse the jobs below.';
+    var hasDemo = !!(bikes && bikes.some(function (b) { return b.key === 'b1' && /\(demo\)/.test(b.name || ''); }));
+    if (removeBtn) removeBtn.hidden = !hasDemo;
+  }
+  if (removeBtn) removeBtn.addEventListener('click', function () {
+    var bikes = (read() || []).filter(function (b) {
+      return !(b.key === 'b1' && /\(demo\)/.test(b.name || ''));
+    });
+    write(bikes);
+    if (selected() === 'b1') { try { localStorage.removeItem(SEL); } catch (e) {} }
+    render();
+  });
+  var form = document.getElementById('add-bike-form');
+  if (form) form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var year = document.getElementById('add-year').value.trim();
+    var model = document.getElementById('add-model').value.trim();
+    if (!model) { status.textContent = 'Give the model a name first \u2014 e.g. Fat Boy.'; return; }
+    var bikes = read() || [];
+    var next = 4;
+    try { next = Math.max(4, parseInt(localStorage.getItem(NEXT) || '4', 10) || 4); } catch (e) {}
+    bikes.forEach(function (b) {
+      var m = /^b(\d+)$/.exec(b && b.key || '');
+      if (m) next = Math.max(next, +m[1] + 1);
+    });
+    var bike = { key: 'b' + next, name: (year ? year + ' ' : '') + model,
+      year: year ? (parseInt(year, 10) || year) : null, model: model,
+      carb: '', carbFacts: {}, notes: '' };
+    bikes.push(bike);
+    write(bikes);
+    select(bike.key);
+    var fold = document.getElementById('add-bike');
+    if (fold) fold.removeAttribute('open');
+  });
+  document.querySelectorAll('.job-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var group = document.getElementById(btn.getAttribute('data-group'));
+      if (!group) return;
+      group.setAttribute('open', '');
+      group.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+  render();
+})();
+</script>
+<footer><p class="disclaimer">Independent project. Not affiliated with or endorsed by Harley-Davidson, S&S Cycle, Keihin, or Clymer. All trademarks belong to their owners.</p></footer>
 </body>
 </html>
