@@ -563,6 +563,19 @@
   </section>
 
 
+    <details class="dash-fold" id="garage-more">
+    <summary>More &mdash; back up / restore the whole garage</summary>
+    <section aria-label="Whole-garage backup and restore">
+      <p>One JSON file with every Pocket Garage tool&rsquo;s records on this device &mdash; bikes, service, fuel, carb, timing, dyno, rides, parts, papers, build sheets and photos. No account, no server: the file is yours. Restore shows a preview first and overwrites nothing until you confirm.</p>
+      <p id="pg-backup-last">Last backup: never (from this browser).</p>
+      <button class="chrome-btn" id="pg-backup-download" type="button">Download whole-garage backup</button>
+      <p><label>Restore from a backup file <input type="file" id="pg-backup-file" accept=".json,application/json"></label></p>
+      <div id="pg-backup-preview" aria-live="polite"></div>
+      <button class="chrome-btn" id="pg-backup-restore" type="button" disabled>Restore previewed backup</button>
+      <p id="pg-backup-status" role="status"></p>
+    </section>
+  </details>
+
   <footer class="foot">
     <p>Built in the garage &mdash; open source &amp; free. No accounts, no tracking, no ads.</p>
     <p class="foot-small">Each app can live on your home screen too &mdash; open one, tap Share &rarr; Add to Home Screen. More tools land here when I get bored enough to publish one &mdash; same shop.</p>
@@ -605,6 +618,7 @@
 </script>
 <script src="polish.js"></script>
 <script src="bike-hero.js"></script>
+<script src="garage-backup.js"></script>
 <script>
 (function () {
   if ('serviceWorker' in navigator) {
