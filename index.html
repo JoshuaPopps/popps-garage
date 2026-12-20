@@ -2,16 +2,24 @@
 <html lang="en" data-theme="1990">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pocket Garage</title>
 <meta name="description" content="One garage, twelve tools — the GPS speedometer, Evo wiring planner, carb tune journal, bike maintenance log, garage dyno, ignition timing helper, garage build sheets, Evo diagnostic, fuel log, parts stash, documents and renewals, and Chopper Daddy's shop manual. Built in the garage, open source and free.">
 <meta name="theme-color" content="#070709">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<style>html{background:#070709}.pg-splash{position:fixed;inset:0;background:#070709;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}</style>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="polish.css">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 </head>
-<body>
+<body data-pg-app="landing">
+<div class="pg-splash" data-pg-splash aria-hidden="true">
+  <img src="assets/icon-192.png" alt="" width="96" height="96">
+  <div class="pg-splash-name">Pocket Garage</div>
+</div>
+<noscript><style>.pg-splash{display:none}</style></noscript>
+
 <main class="wrap">
 
   <header class="masthead">
@@ -555,6 +563,8 @@
 
 </main>
 <script src="sw-update.js"></script>
+<script src="polish.js"></script>
+<script src="bike-hero.js"></script>
 <script>
 (function () {
   if ('serviceWorker' in navigator) {

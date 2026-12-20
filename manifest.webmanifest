@@ -1,6 +1,9 @@
 {
  "background_color": "#070709",
- "description": "Pocket Garage \u2014 start with your bike. Fix it, tune it, track it, ride. Free, open source, works offline, no account.",
+ "categories": [
+  "utilities"
+ ],
+ "description": "Pocket Garage — start with your bike. Fix it, tune it, track it, ride. Free, open source, works offline, no account.",
  "display": "standalone",
  "icons": [
   {
@@ -28,9 +31,34 @@
    "type": "image/png"
   }
  ],
+ "id": "./",
  "name": "Pocket Garage",
  "scope": ".",
  "short_name": "Pocket Garage",
+ "shortcuts": [
+  {
+   "icons": [
+    {
+     "sizes": "192x192",
+     "src": "assets/icon-192.png",
+     "type": "image/png"
+    }
+   ],
+   "name": "Garage Dyno",
+   "url": "https://joshuapopps.github.io/popps-garage-dyno/"
+  },
+  {
+   "icons": [
+    {
+     "sizes": "192x192",
+     "src": "assets/icon-192.png",
+     "type": "image/png"
+    }
+   ],
+   "name": "Library Reader",
+   "url": "https://joshuapopps.github.io/library-reader-pwa/"
+  }
+ ],
  "start_url": ".",
  "theme_color": "#070709"
 }
