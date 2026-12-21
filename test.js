@@ -64,11 +64,23 @@ check("backup preview rejects junk",
   Backup.previewBackup({ format: "nope" }).ok === false &&
   Backup.previewBackup(null).ok === false);
 const sw = fs.readFileSync(path.join(__dirname, "sw.js"), "utf8");
-check("sw cache v41, garage-backup precached, no duplicate index",
-  sw.includes("pocket-garage-v41") && sw.includes("garage-backup.js") &&
+check("sw cache v42, garage-backup precached, no duplicate index",
+  sw.includes("pocket-garage-v42") && sw.includes("garage-backup.js") &&
   !sw.includes("'index.html'"));
 const html = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
 check("landing More backup fold present, first screen calm",
   html.includes('id="garage-more"') && html.includes('id="pg-backup-restore"') && html.includes('disabled>Restore previewed backup'));
+const css = fs.readFileSync(path.join(__dirname, "styles.css"), "utf8");
+check("one chrome primary: Add Your Bike, demo secondary, no contradiction copy",
+  html.includes('class="add-bike-primary"') && html.includes("bike-chip-demo") &&
+  !html.includes("No bike picked yet"));
+check("What's New + backup both behind More",
+  html.indexOf('id="garage-more"') < html.indexOf('id="whats-new"') &&
+  html.indexOf('id="whats-new"') < html.indexOf('class="foot"'));
+check("add-bike hit areas floor at 44px, primary 56px",
+  css.includes(".add-bike summary { display: flex; align-items: center; min-height: 44px") &&
+  css.includes("summary.add-bike-primary") && css.includes("min-height: 56px"));
+check("checking-the-garage timeout state present",
+  html.includes("read the tools on this phone"));
 console.log("\n" + passed + " passed, " + failed + " failed");
 process.exit(failed ? 1 : 0);

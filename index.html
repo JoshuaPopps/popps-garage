@@ -30,7 +30,7 @@
 <!-- Pocket Garage bike family picker (Dec 20 2026): profile-first,
      no-profile browse stays — close this and use the tool as-is. -->
 <details class="pg-bike-picker-wrap" id="pg-bike-picker-wrap" style="margin:14px 0">
-  <summary style="cursor:pointer;min-height:44px;font-weight:700">Add your bike — what do you ride?</summary>
+  <summary class="add-bike-primary">Add your bike &mdash; what do you ride?</summary>
   <div id="pg-bike-picker"></div>
   <p id="pg-bike-picker-status" role="status"></p>
 </details>
@@ -41,7 +41,7 @@
     <h2 class="chrome-text">Start here: your bike</h2>
     <p class="start-sub">Pick your bike, then pick the job. That&rsquo;s it &mdash; every tool is under one of four jobs.</p>
     <div class="bike-picker" id="bike-picker"></div>
-    <p class="bike-status" id="bike-status">No bike picked yet &mdash; add yours, try the demo, or just browse the jobs below.</p>
+    <p class="bike-status" id="bike-status">Demo bike shown &mdash; add yours above, or tap the demo to look around, then pick a job.</p>
     <div class="job-grid">
       <button class="job-btn" type="button" data-group="group-fix">Fix it<small>Something&rsquo;s wrong</small></button>
       <button class="job-btn" type="button" data-group="group-tune">Tune it<small>Carb, timing, power</small></button>
@@ -72,6 +72,16 @@
     <p class="dash-note" id="dash-note"></p>
   </section>
   </details>
+  <script>
+  /* If the glance board never renders (script error / storage blocked),
+     say so instead of checking forever. The jobs below still work. */
+  setTimeout(function () {
+    var w = document.getElementById('dash-wide');
+    if (w && /Checking the garage/.test(w.textContent)) {
+      w.textContent = 'Couldn\u2019t read the tools on this phone \u2014 the jobs below still work.';
+    }
+  }, 4000);
+  </script>
 
   <section aria-label="Garage tools by job">
 
@@ -209,6 +219,17 @@
 
   </section>
 
+    <details class="dash-fold" id="garage-more">
+    <summary>More &mdash; what&rsquo;s new, back up / restore the whole garage</summary>
+    <section aria-label="Whole-garage backup and restore">
+      <p>One JSON file with every Pocket Garage tool&rsquo;s records on this device &mdash; bikes, service, fuel, carb, timing, dyno, rides, parts, papers, build sheets and photos. No account, no server: the file is yours. Restore shows a preview first and overwrites nothing until you confirm.</p>
+      <p id="pg-backup-last">Last backup: never (from this browser).</p>
+      <button class="chrome-btn" id="pg-backup-download" type="button">Download whole-garage backup</button>
+      <p><label>Restore from a backup file <input type="file" id="pg-backup-file" accept=".json,application/json"></label></p>
+      <div id="pg-backup-preview" aria-live="polite"></div>
+      <button class="chrome-btn" id="pg-backup-restore" type="button" disabled>Restore previewed backup</button>
+      <p id="pg-backup-status" role="status"></p>
+    </section>
   <section class="changelog" id="whats-new" aria-label="What's new">
     <div class="changelog-head">
       <h2 class="chrome-text">What&rsquo;s New</h2>
@@ -561,19 +582,6 @@
     <p class="log-note">The Evo Wiring Planner isn&rsquo;t versioned in the build record, so it has no entry here.</p>
     </div>
   </section>
-
-
-    <details class="dash-fold" id="garage-more">
-    <summary>More &mdash; back up / restore the whole garage</summary>
-    <section aria-label="Whole-garage backup and restore">
-      <p>One JSON file with every Pocket Garage tool&rsquo;s records on this device &mdash; bikes, service, fuel, carb, timing, dyno, rides, parts, papers, build sheets and photos. No account, no server: the file is yours. Restore shows a preview first and overwrites nothing until you confirm.</p>
-      <p id="pg-backup-last">Last backup: never (from this browser).</p>
-      <button class="chrome-btn" id="pg-backup-download" type="button">Download whole-garage backup</button>
-      <p><label>Restore from a backup file <input type="file" id="pg-backup-file" accept=".json,application/json"></label></p>
-      <div id="pg-backup-preview" aria-live="polite"></div>
-      <button class="chrome-btn" id="pg-backup-restore" type="button" disabled>Restore previewed backup</button>
-      <p id="pg-backup-status" role="status"></p>
-    </section>
   </details>
 
   <footer class="foot">
@@ -1459,7 +1467,8 @@
     picker.innerHTML = '';
     list.forEach(function (b) {
       var btn = document.createElement('button');
-      btn.type = 'button'; btn.className = 'bike-chip';
+      btn.type = 'button';
+      btn.className = 'bike-chip' + ((b.demo || /\(demo\)/.test(b.name || '')) ? ' bike-chip-demo' : '');
       btn.setAttribute('aria-pressed', b.key === sel ? 'true' : 'false');
       btn.textContent = b.name || ((b.year || '') + ' ' + (b.model || 'Bike'));
       btn.addEventListener('click', function () {
@@ -1470,9 +1479,12 @@
     });
     var current = null;
     list.forEach(function (b) { if (b.key === sel) current = b; });
+    var onlyDemo = list.every(function (b) { return b.demo || /\(demo\)/.test(b.name || ''); });
     status.textContent = current
       ? 'Working on: ' + current.name + ' \u2014 now pick the job.'
-      : 'No bike picked yet \u2014 add yours, try the demo, or just browse the jobs below.';
+      : onlyDemo
+        ? 'Demo bike shown \u2014 add yours above, or tap the demo to look around, then pick a job.'
+        : 'Pick your bike above \u2014 then pick the job.';
     var hasDemo = !!(bikes && bikes.some(function (b) { return b.key === 'b1' && /\(demo\)/.test(b.name || ''); }));
     if (removeBtn) removeBtn.hidden = !hasDemo;
   }
