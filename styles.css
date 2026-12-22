@@ -138,12 +138,18 @@ h1 {
   background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.05) 45%, transparent 60%);
 }
 
-.card:hover,
 .card:focus-visible {
   transform: translate(-2px, -2px);
   border-color: var(--line-strong);
   box-shadow: var(--shadow), var(--glow);
   outline: none;
+}
+@media (hover: hover) {
+  .card:hover {
+    transform: translate(-2px, -2px);
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow), var(--glow);
+  }
 }
 
 .card:active {

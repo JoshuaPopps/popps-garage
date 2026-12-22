@@ -64,8 +64,8 @@ check("backup preview rejects junk",
   Backup.previewBackup({ format: "nope" }).ok === false &&
   Backup.previewBackup(null).ok === false);
 const sw = fs.readFileSync(path.join(__dirname, "sw.js"), "utf8");
-check("sw cache v42, garage-backup precached, no duplicate index",
-  sw.includes("pocket-garage-v42") && sw.includes("garage-backup.js") &&
+check("sw cache v43, garage-backup precached, no duplicate index",
+  sw.includes("pocket-garage-v43") && sw.includes("garage-backup.js") &&
   !sw.includes("'index.html'"));
 const html = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
 check("landing More backup fold present, first screen calm",
